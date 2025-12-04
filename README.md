@@ -10,6 +10,8 @@
 ## 2. 模型架構概述
 模型使用 `RawToRgbNet_V2`（見 model_new.py）。
 
+![模型架構圖](src/flow.jpg)
+
 核心設計包含：
 - Encoder：多層卷積 + ResBlock 特徵提取  
 - Bottleneck：雙層 Self-Attention Block（含可學習 2D 位置編碼）  
@@ -151,6 +153,3 @@ record/               # 訓練紀錄
 
 並提供可重複使用的訓練與推論流程。
 
----
-
-如需英文版、簡短版或加上模型架構圖，我也可以再為你製作！
