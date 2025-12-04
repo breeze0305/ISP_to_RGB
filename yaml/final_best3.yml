@@ -1,0 +1,20 @@
+wandb_entity: benfeng99
+project_name: raw_isp
+exp_name: final_best3
+
+
+use_wandb: True
+
+train_path: src_data/train
+val_path: src_data/val
+
+batch_size: 8
+num_workers: 8
+
+lr: 1e-4
+max_epochs: 200
+warmup_epochs: 5
+min_lr: 1e-6
+
+device: cuda
+
